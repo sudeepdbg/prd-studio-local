@@ -5,7 +5,7 @@
 > LLM. No data leaves your computer.
 
 <p>
-  <a href="https://github.com/sudkumar/prd-studio-local/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sudkumar/prd-studio-local/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/sudeepdbg/prd-studio-local/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/sudeepdbg/prd-studio-local/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
   <img alt="Node >= 18" src="https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg">
   <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-blue.svg">
